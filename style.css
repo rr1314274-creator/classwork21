@@ -1,0 +1,300 @@
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+min-width: 1200px;
+font-family: "IBM Plex Sans", Arial, sans-serif;
+color: #3d3d3d;
+}
+a {
+text-decoration: none;
+color: inherit;
+}
+.container {
+width: 1128px;
+margin: 0 auto;
+}
+.box2,
+.box9,
+.box11,
+.box37,
+.box41,
+.box45 {
+display: flex;
+justify-content: space-between;
+}
+.box2 {
+height: 70px;
+align-items: center;
+}
+.box3 {
+display: flex;
+align-items: center;
+gap: 10px;
+color: hsl(154, 37%, 51%);
+font-size: 20px;
+font-weight: bold;
+}
+.box4 {
+width: 48px;
+height: 40px;
+}
+.box6 {
+color: hsl(0, 0%, 53%);
+margin-right: 24px;
+}
+.box7 {
+display: inline-block;
+padding: 12px 22px;
+border: 1px solid #ddd;
+border-radius: 4px;
+color: hsl(154, 37%, 51%);
+font-weight: bold;
+}
+.box7:hover {
+background-color: hsl(157, 33%, 91%);
+}
+.box8 {
+border-top: 1px solid #eee;
+border-bottom: 1px solid #eee;
+}
+.box9 a {
+position: relative;
+padding: 15px 0;
+color: hsl(0, 0%, 47%);
+}
+.box9 a:hover {
+color: hsl(154, 37%, 51%);
+}
+.box9 .active::after {
+content: "";
+position: absolute;
+left: 0;
+bottom: 0;
+width: 100%;
+height: 3px;
+background-color: hsl(154, 37%, 51%);
+}
+.box11 {
+height: 440px;
+}
+.box12 {
+padding-top: 70px;
+}
+h1,
+h2 {
+font-family: "IBM Plex Serif", Georgia, serif;
+}
+h1 {
+font-size: 52px;
+margin-bottom: 40px;
+}
+.box11 p {
+line-height: 28px;
+margin-bottom: 28px;
+}
+.box13 {
+width: 520px;
+height: 390px;
+align-self: flex-end;
+}
+.box14 {
+background-color: #f9f8fe;
+padding: 100px 0;
+}
+.box15 {
+display: flex;
+flex-wrap: wrap;
+gap: 24px;
+}
+.box16,
+.box17,
+.box29,
+.box30,
+.box34,
+.box35 {
+width: 552px;
+height: 552px;
+border-radius: 16px;
+padding-top: 40px;
+text-align: center;
+font-size: 22px;
+line-height: 32px;
+}
+.box16,
+.box30 {
+background-color: #ffe2da;
+}
+.box17 {
+background-color: #dfefe9;
+}
+.box29,
+.box35 {
+background-color: #e7e7fd;
+}
+.box34 {
+background-color: #fff2cc;
+}
+.box18 {
+display: block;
+width: 360px;
+height: 360px;
+margin: 40px auto 0;
+}
+.box19,
+.box31 {
+position: relative;
+width: 1128px;
+height: 552px;
+border-radius: 16px;
+padding-top: 40px;
+font-size: 22px;
+line-height: 32px;
+}
+.box19 {
+background-color: #fff2cc;
+text-align: center;
+}
+.box31 {
+background-color: #dfefe9;
+text-align: left;
+}
+.box31 p {
+padding-left: 40px;
+}
+.box22 {
+position: absolute;
+left: 0;
+bottom: 0;
+width: 320px;
+height: 380px;
+}
+.box28 {
+position: absolute;
+right: 0;
+bottom: 0;
+width: 340px;
+height: 380px;
+}
+.box23 {
+width: 254px;
+margin: 34px auto 0;
+padding: 18px 16px;
+background-color: white;
+border-radius: 10px;
+}
+.box23 h3 {
+font-size: 20px;
+line-height: 24px;
+margin-bottom: 14px;
+}
+.box24 {
+display: block;
+text-align: left;
+font-size: 11px;
+line-height: 16px;
+border: 1px solid #eee;
+border-radius: 4px;
+padding: 4px 10px;
+margin-bottom: 8px;
+}
+.box25 {
+display: block;
+width: 100%;
+border: none;
+}
+.box14 button {
+width: 100%;
+height: 44px;
+border-radius: 4px;
+font-weight: bold;
+cursor: pointer;
+}
+.box26 {
+border: none;
+background-color: #55b089;
+color: white;
+margin-bottom: 10px;
+}
+.box27 {
+border: 1px solid #eee;
+background-color: white;
+color: #55b089;
+}
+.box26:hover {
+background-color: #449a75;
+}
+.box32 {
+position: absolute;
+left: 0;
+bottom: 0;
+width: 450px;
+height: 350px;
+}
+.box33 {
+position: absolute;
+right: 30px;
+top: 30px;
+width: 530px;
+height: 490px;
+}
+.box36 {
+background-color: #dfefe9;
+padding: 70px 0;
+}
+.box37 {
+justify-content: flex-start;
+align-items: center;
+gap: 220px;
+}
+h2 {
+font-size: 36px;
+margin-bottom: 20px;
+}
+.box36 p {
+color: #666;
+line-height: 28px;
+}
+.box39 {
+width: 168px;
+height: 168px;
+border-radius: 50%;
+background-color: white;
+}
+.box40 {
+padding-top: 60px;
+padding-bottom: 40px;
+font-size: 15px;
+}
+.box42 {
+width: 260px;
+}
+.box42 p {
+margin-top: 20px;
+}
+.box42 .box7 {
+margin-top: 24px;
+}
+.box43,
+.box44 {
+width: 230px;
+}
+.box43 a,
+.box44 a {
+display: block;
+margin-bottom: 24px;
+line-height: 24px;
+}
+.box43 a:hover,
+.box44 a:hover {
+color: #55b089;
+}
+.box45 {
+border-top: 1px solid #eee;
+margin-top: 40px;
+padding-top: 24px;
+font-size: 13px;
+color: #999;
+}
